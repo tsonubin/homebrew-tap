@@ -1,11 +1,11 @@
 # frozen_string_literal: true
 
 # Homebrew formula (generated). Install:
-#   brew tap tsonubin/sub-maker https://github.com/tsonubin/sub-maker
+#   brew tap tsonubin/tap
 #   brew install sub-maker
 class SubMaker < Formula
   desc "TUI to set up a sing-box proxy server and Clash subscription"
-  homepage "https://github.com/tsonubin/sub-maker"
+  homepage ""
   version "0.2.1"
   license :cannot_represent
 
